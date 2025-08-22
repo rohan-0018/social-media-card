@@ -1,0 +1,140 @@
+body{
+    background-color: #141414;
+    display: grid;
+    place-items: center;
+    min-height: 50vh;
+}
+
+
+
+.card{
+    
+    background-color:#1F1F1F ;
+    height: 550px;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display:grid;
+    place-items: center;
+    min-height: 50vh;
+    margin-top: 100px;
+
+    
+}
+.avatar{
+    border-radius: 50%;
+    height:70px;
+    width:70px;
+    position: absolute;
+    top:140px;
+    
+    }
+.para{
+    color:white;
+    font-size: x-large;
+    position: relative;
+    bottom: 15px;
+}
+.para2{
+    color: #b4e20e;
+    position: absolute;
+    bottom: 450px;
+    font-size: 13px;
+}
+.para3{
+    color: white;
+    position:relative;
+    bottom: 220px;
+    font-size: 14px;
+}
+.box1{
+    position: absolute;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    width:300px;
+    height: 50px;
+    border-radius: 10px;
+    top:330px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.link1{
+    text-decoration: none;
+    color: white;
+   
+}
+.box2{
+     position: absolute;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    width:300px;
+    height: 50px;
+    border-radius: 10px;
+    top:390px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.link2{
+    text-decoration: none;
+    color: white;
+}
+.box3{
+      position: absolute;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    width:300px;
+    height: 50px;
+    border-radius: 10px;
+    top:450px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.link3{
+    text-decoration: none;
+    color: white;
+}
+.box4{
+      position: absolute;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    width:300px;
+    height: 50px;
+    border-radius: 10px;
+    top:510px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.link4{
+    text-decoration: none;
+    color: white;
+}
+.box5{
+      position: absolute;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    border: 1px solid black;
+    width:300px;
+    height: 50px;
+    border-radius: 10px;
+    top:570px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.link5{
+    text-decoration: none;
+    color: white;
+}
